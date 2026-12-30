@@ -1,0 +1,25 @@
+{
+  "run_time": "2026-12-30 19:10:15",
+  "sources": {
+    "customers": {
+      "read": 65,
+      "loaded": 60,
+      "rejected": 3,
+      "duplicates_removed": 2
+    },
+    "products": {
+      "read": 12,
+      "loaded": 8,
+      "rejected": 3,
+      "duplicates_removed": 1
+    },
+    "orders": {
+      "read": 310,
+      "loaded": 300,
+      "rejected": 8,
+      "duplicates_removed": 2
+    }
+  },
+  "total_rejected": 14,
+  "loaded_orders_revenue_inr": 9800244
+}

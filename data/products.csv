@@ -1,0 +1,13 @@
+product_id,product_name,category,unit_price,updated_at
+1,Desk,Furniture,12000,2026-01-01
+2,Headphones,Electronics,2500,2026-01-01
+3,Laptop,Electronics,55000,2026-01-01
+4,Mobile Phone,Electronics,18000,2026-01-01
+5,Notebook,Stationery,120,2026-01-01
+6,Office Chair,Furniture,8500,2026-01-01
+7,Pen Pack,Stationery,250,2026-01-01
+8,Water Bottle,Home,499,2026-01-01
+1,Desk,Furniture,12000,2026-05-01
+90,Broken Item,Electronics,-500,2026-01-01
+91,Mystery Item,,100,2026-01-01
+92,Free Item,Home,0,2026-01-01
